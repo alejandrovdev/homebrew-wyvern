@@ -6,8 +6,8 @@ class Wyvern < Formula
   desc "One command for coding agents: lanes, ready sessions, equipped projects and more"
   homepage "https://github.com/alejandrovdev/wyvern"
   url "https://github.com/alejandrovdev/wyvern.git",
-      tag:      "v1.0.0",
-      revision: "65c53e154dea96e922cab137cb2b9b90af95b39a"
+      tag:      "v1.1.0",
+      revision: "2e53795e8899ff717551f22307f8cc2c7309a367"
   license "MIT"
   head "https://github.com/alejandrovdev/wyvern.git", branch: "main"
 
